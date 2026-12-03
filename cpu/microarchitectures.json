@@ -4604,7 +4604,7 @@
         ],
         "clang": [
           {
-            "versions": "9.0:12.0",
+            "versions": "9.0:12.99",
             "flags": "-march=armv8.4-a"
           },
           {
@@ -4682,11 +4682,11 @@
         ],
         "clang": [
           {
-            "versions": "9.0:12.0",
+            "versions": "9.0:12.99",
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:",
+            "versions": "13.0:15.99",
             "flags": "-mcpu=apple-m1"
           },
           {
@@ -4700,7 +4700,7 @@
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:14.0.2",
+            "versions": "13.0:14.0.1",
             "flags": "-mcpu=apple-m1"
           },
           {
@@ -4768,11 +4768,11 @@
         ],
         "clang": [
           {
-            "versions": "9.0:12.0",
+            "versions": "9.0:12.99",
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:",
+            "versions": "13.0:15.99",
             "flags": "-mcpu=apple-m1"
           },
           {
@@ -4786,11 +4786,11 @@
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:14.0.2",
+            "versions": "13.0:14.0.1",
             "flags": "-mcpu=apple-m1"
           },
           {
-            "versions": "14.0.2:15",
+            "versions": "14.0.2:15.99",
             "flags": "-mcpu=apple-m2"
           },
           {
@@ -4856,15 +4856,15 @@
         ],
         "clang": [
           {
-            "versions": "9.0:12.0",
+            "versions": "9.0:12.99",
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:",
+            "versions": "13.0:15.99",
             "flags": "-mcpu=apple-m1"
           },
           {
-            "versions": "16.0:18",
+            "versions": "16.0:18.99",
             "flags": "-mcpu=apple-m3"
           },
           {
@@ -4878,15 +4878,15 @@
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:14.0.2",
+            "versions": "13.0:14.0.1",
             "flags": "-mcpu=apple-m1"
           },
           {
-            "versions": "14.0.2:15",
+            "versions": "14.0.2:15.99",
             "flags": "-mcpu=apple-m2"
           },
           {
-            "versions": "16:",
+            "versions": "16:16.99",
             "flags": "-mcpu=apple-m3"
           },
           {
@@ -4959,19 +4959,19 @@
         ],
         "clang": [
           {
-            "versions": "9.0:12.0",
+            "versions": "9.0:12.99",
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:15",
+            "versions": "13.0:15.99",
             "flags": "-mcpu=apple-m1"
           },
           {
-            "versions": "16.0:18",
+            "versions": "16.0:18.99",
             "flags": "-mcpu=apple-m3"
           },
           {
-            "versions": "19:21",
+            "versions": "19:21.99",
             "flags": "-mcpu=apple-m4"
           },
           {
@@ -4985,19 +4985,19 @@
             "flags": "-march=armv8.5-a"
           },
           {
-            "versions": "13.0:14.0.2",
+            "versions": "13.0:14.0.1",
             "flags": "-mcpu=apple-m1"
           },
           {
-            "versions": "14.0.2:15",
+            "versions": "14.0.2:15.99",
             "flags": "-mcpu=apple-m2"
           },
           {
-            "versions": "16:",
+            "versions": "16:16.99",
             "flags": "-mcpu=apple-m3"
           },
           {
-            "versions": "17:20",
+            "versions": "17:20.99",
             "flags": "-mcpu=apple-m4"
           },
           {
