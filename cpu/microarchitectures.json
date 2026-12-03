@@ -4897,6 +4897,117 @@
       },
       "cpupart": "Unknown"
     },
+    "m5": {
+      "from": [
+        "m4",
+        "armv8.6a"
+      ],
+      "vendor": "Apple",
+      "features": [
+        "fp",
+        "asimd",
+        "evtstrm",
+        "aes",
+        "pmull",
+        "sha1",
+        "sha2",
+        "crc32",
+        "atomics",
+        "fphp",
+        "asimdhp",
+        "cpuid",
+        "asimdrdm",
+        "jscvt",
+        "fcma",
+        "lrcpc",
+        "dcpop",
+        "sha3",
+        "asimddp",
+        "sha512",
+        "asimdfhm",
+        "dit",
+        "uscat",
+        "ilrcpc",
+        "flagm",
+        "ssbs",
+        "sb",
+        "paca",
+        "pacg",
+        "dcpodp",
+        "flagm2",
+        "frint",
+        "ecv",
+        "bf16",
+        "i8mm",
+        "bti",
+        "sme",
+        "sme2",
+        "mte",
+        "cssc",
+        "hbc",
+        "sme2p1",
+        "smeb16b16",
+        "smef16f16",
+        "sveb16b16"
+      ],
+      "compilers": {
+        "gcc": [
+          {
+            "versions": "14.1:",
+            "flags": "-march=armv9.2-a+nosve -mtune=generic"
+          }
+        ],
+        "clang": [
+          {
+            "versions": "9.0:12.0",
+            "flags": "-march=armv8.5-a"
+          },
+          {
+            "versions": "13.0:15",
+            "flags": "-mcpu=apple-m1"
+          },
+          {
+            "versions": "16.0:18",
+            "flags": "-mcpu=apple-m3"
+          },
+          {
+            "versions": "19:21",
+            "flags": "-mcpu=apple-m4"
+          },
+          {
+            "versions": "22:",
+            "flags": "-mcpu=apple-m5"
+          }
+        ],
+        "apple-clang": [
+          {
+            "versions": "11.0:12.5",
+            "flags": "-march=armv8.5-a"
+          },
+          {
+            "versions": "13.0:14.0.2",
+            "flags": "-mcpu=apple-m1"
+          },
+          {
+            "versions": "14.0.2:15",
+            "flags": "-mcpu=apple-m2"
+          },
+          {
+            "versions": "16:",
+            "flags": "-mcpu=apple-m3"
+          },
+          {
+            "versions": "17:20",
+            "flags": "-mcpu=apple-m4"
+          },
+          {
+            "versions": "21:",
+            "flags": "-mcpu=apple-m5"
+          }
+        ]
+      },
+      "cpupart": "Unknown"
+    },
     "arm": {
       "from": [],
       "vendor": "generic",
