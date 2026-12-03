@@ -4947,7 +4947,8 @@
         "hbc",
         "sme2p1",
         "smeb16b16",
-        "smef16f16"
+        "smef16f16",
+        "sveb16b16"
       ],
       "compilers": {
         "gcc": [
